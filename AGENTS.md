@@ -2,7 +2,7 @@
 
 > dev-agent（Atlas）名下的子项目 · 本项目规则本体
 
-cmux 的 Android 客户端：在 Android 手机上连接 macOS 上的 [cmux](https://github.com/xhqing/cmux)，看终端、看编码 agent 在干什么、必要时接管输入。与本项目之外的 cmux 仓库**代码解耦**，只按协议对接。
+cmux 的 Android 客户端：在 Android 手机上连接 macOS 上的 [cmux](https://github.com/carboncmdr/cmux)，看终端、看编码 agent 在干什么、必要时接管输入。与本项目之外的 cmux 仓库**代码解耦**，只按协议对接。
 
 ## 归谁负责
 

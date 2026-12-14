@@ -12,7 +12,7 @@
 
 ## 对端：cmux 的 Mobile host
 
-Mac 侧实现在 [cmux](https://github.com/xhqing/cmux) 仓库，参照物是这些位置：
+Mac 侧实现在 [cmux](https://github.com/carboncmdr/cmux) 仓库，参照物是这些位置：
 
 | 内容 | cmux 仓库路径 |
 | --- | --- |

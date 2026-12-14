@@ -14,7 +14,7 @@
 
 > The cmux client for Android: watch your terminal and your coding agents from a phone, and step in when they need you.
 
-This is the Android counterpart of [cmux](https://github.com/xhqing/cmux) — a Ghostty-based macOS terminal with vertical tabs built for multitasking with coding agents. Upstream ships an iOS beta whose source is not public; Android has nothing. This project fills that gap by talking to the protocol the Mac side already speaks.
+This is the Android counterpart of [cmux](https://github.com/carboncmdr/cmux) — a Ghostty-based macOS terminal with vertical tabs built for multitasking with coding agents. Upstream ships an iOS beta whose source is not public; Android has nothing. This project fills that gap by talking to the protocol the Mac side already speaks.
 
 ## Status
 
@@ -40,7 +40,7 @@ Details, including the lane list and the field-naming rules, are in `DEVELOPMENT
 
 ## Requirements
 
-- A Mac running [cmux](https://github.com/xhqing/cmux) with the Mobile host enabled
+- A Mac running [cmux](https://github.com/carboncmdr/cmux) with the Mobile host enabled
 - Android 10 (API 29) or newer — `iroh-ffi` requires it
 - JDK 17 and Android SDK for local builds (CI has both)
 
@@ -50,4 +50,4 @@ See `CONTRIBUTING.md`. You keep the copyright in what you send; the contribution
 
 ## Licence
 
-MIT — see `LICENSE.md`. Copyright (c) 2026 xhqing and contributors.
+MIT — see `LICENSE.md`. Copyright (c) 2026 carboncmdr and contributors.

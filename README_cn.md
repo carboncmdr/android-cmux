@@ -14,7 +14,7 @@
 
 > cmux 的 Android 客户端：在手机上看着终端和编码 agent 干活，需要时再接管。
 
-这是 [cmux](https://github.com/xhqing/cmux) 的 Android 对应物。cmux 是基于 Ghostty 的 macOS 终端，带竖向标签页，专为同时跟多个编码 agent 打交道而做。上游有一个 iOS beta，源码不公开；Android 上什么都没有。本项目补上这一块——用的是 Mac 侧已经说好的那套协议。
+这是 [cmux](https://github.com/carboncmdr/cmux) 的 Android 对应物。cmux 是基于 Ghostty 的 macOS 终端，带竖向标签页，专为同时跟多个编码 agent 打交道而做。上游有一个 iOS beta，源码不公开；Android 上什么都没有。本项目补上这一块——用的是 Mac 侧已经说好的那套协议。
 
 ## 状态
 
@@ -40,7 +40,7 @@ lane 清单、字段命名规则等细节见 `DEVELOPMENT.md`。
 
 ## 环境要求
 
-- 一台运行 [cmux](https://github.com/xhqing/cmux) 并开启 Mobile host 的 Mac
+- 一台运行 [cmux](https://github.com/carboncmdr/cmux) 并开启 Mobile host 的 Mac
 - Android 10（API 29）及以上——`iroh-ffi` 的要求
 - 本地构建需要 JDK 17 与 Android SDK（CI 两者都有）
 
@@ -50,4 +50,4 @@ lane 清单、字段命名规则等细节见 `DEVELOPMENT.md`。
 
 ## 许可
 
-MIT，见 `LICENSE.md`。版权归 xhqing and contributors（2026）。
+MIT，见 `LICENSE.md`。版权归 carboncmdr and contributors（2026）。
